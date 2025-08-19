@@ -1,0 +1,27 @@
+import React from 'react'
+
+export default function Createcirecledicon() {
+  return (
+    <>
+      <svg viewBox='0 0 512 512' version='1.1' xmlns='http://www.w3.org/2000/svg' fill='#fff' stroke='#fff'>
+        <g id='SVGRepo_bgCarrier' strokeWidth='0'></g>
+        <g id='SVGRepo_tracerCarrier' strokeLinecap='round' strokeLinejoin='round'></g>
+        <g id='SVGRepo_iconCarrier'>
+          {' '}
+          <title>folder-up</title>{' '}
+          <g id='Page-1' stroke='none' strokeWidth='1' fill='none' fillRule='evenodd'>
+            {' '}
+            <g id='icon' fill='#fff' transform='translate(42.666667, 85.333333)'>
+              {' '}
+              <path
+                d='M178.083413,1.42108547e-14 L232.041813,42.6666667 L426.666667,42.6666667 L426.666667,341.333333 L3.55271368e-14,341.333333 L3.55271368e-14,1.42108547e-14 L178.083413,1.42108547e-14 Z M163.24992,42.6666667 L42.6666667,42.6666667 L42.6666667,298.666667 L192.088,298.666 L192.540654,189.609135 L143.62268,238.527108 L113.456067,208.360495 L213.873987,107.838255 L314.289347,208.360495 L284.122734,238.527108 L235.20732,189.611695 L234.755,298.666 L384,298.666667 L384,85.3333333 L217.20832,85.3333333 L163.24992,42.6666667 Z'
+                id='Shape'>
+                {' '}
+              </path>{' '}
+            </g>{' '}
+          </g>{' '}
+        </g>
+      </svg>
+    </>
+  )
+}
